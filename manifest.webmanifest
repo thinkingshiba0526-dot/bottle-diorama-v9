@@ -1,0 +1,16 @@
+{
+  "name": "ボトルジオラマ プロンプトメーカー v9",
+  "short_name": "ジオラマv9",
+  "description": "ボトルジオラマ プロンプトメーカーの有料版（v9）です。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101525",
+  "theme_color": "#E8DBC6",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
