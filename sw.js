@@ -1,7 +1,7 @@
 // ボトルジオラマ プロンプトメーカー v9（スマホのアプリ用）
 // 一度開いたら、電波が弱いところでも開けるように、ページを保存しておく。
 // ページを新しくしたときは、下の名前の数字を1つ増やす（v9-1 → v9-2）。
-var CACHE = 'bottle-diorama-v9-2';
+var CACHE = 'bottle-diorama-v9-3';
 var FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', function(e){
